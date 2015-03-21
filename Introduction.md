@@ -1,3 +1,4 @@
+# SCON: Java SPARQL Connectivity API
 The purpose of this library is to provide a SPARQL API in a framework that will appear familiar to users of JDBC.
 
 Since RDF does not have the same structure as data in a relational database, some elements of JDBC cannot be duplicated in SPARQL. However, some of the basic ideas are kept. The initial goal of this project was to make the following JDBC code execute a SPARQL query on a SPARQL endpoint:
